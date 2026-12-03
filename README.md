@@ -1,5 +1,5 @@
 <img width="1050" height="80" alt="tumblr_1da9962182ab036ce50a09fe6c4efa65_65265f00_1280" src="https://github.com/user-attachments/assets/4bcb43e8-2f44-4251-a918-7f865829e171" /> <br/>
-<p align="center"> <img width="758" height="329" alt="tumblr_1bf6c93fc6bff20303aa8781f7c39bd4_4b258a87_2048" src="https://github.com/user-attachments/assets/3cfb97cf-2b6f-4b83-870a-4d0218b94f1c" /> <p align="center">  <br/> <br/>
+<p align="center"> <img width="758" height="329" alt="728822802-3cfb97cf-2b6f-4b83-870a-4d0218b94f1c" src="https://github.com/user-attachments/assets/b5b50a72-80cf-4b59-8e9b-0f8f72b80d18" /> <p align="center">  <br/> <br/>
 <sup>w2i - usually on ponytown while watching movies</sup> <br/>
 <sup>feel free to cuddle or hide! i enjoy the company</sup> <br/> <br/>
 <sup>check out my strawpage for extra info</sup> <br/> <br/> <br/>
