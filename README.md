@@ -2,5 +2,6 @@
 <p align="center"> <img width="758" height="329" alt="728822802-3cfb97cf-2b6f-4b83-870a-4d0218b94f1c" src="https://github.com/user-attachments/assets/b5b50a72-80cf-4b59-8e9b-0f8f72b80d18" /> <p align="center">  <br/>
 <sup>w2i - usually on ponytown while watching movies</sup> <br/>
 <sup>feel free to cuddle or hide! i enjoy the company</sup> <br/> <br/>
-<sup>check out my strawpage for extra info</sup> <br/> <br/> <br/>
+<sup>check out my strawpage for extra info</sup> <br/> 
+<sup>i have an atabook too....jsyk</sup> <br/> <br/> <br/>
 <img width="850" height="4" alt="tumblr_d196c4a8b87d9ba2c999de2882348297_8d6f6b3f_1280" src="https://github.com/user-attachments/assets/59893746-93fb-49f2-bbf5-2462e4c7d53a" />
